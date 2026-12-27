@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Basics
+        </title>
+        <style>
+            body {
+                background-color: pink;
+            }
+            h1 {
+                text-align: center;
+                color: white;
+                font-size: 120px;
+            }
+            
+            .gallery {
+                display: flex;
+                justify-content: space-between;
+            }
+
+            .cat img {
+                width: 350px;
+                height: 350px;
+            }
+            
+            
+        </style>
+    </head>
+    <body>
+        <h1>
+            Piscine Web!!
+        </h1>
+        <div class="gallery">
+            <div class="cat">
+                <a href="https://www.uniqlo.com/th/en/" target="_blank">
+                    <img src="https://down-th.img.susercontent.com/file/id-11134207-7r990-ltcenqkwkmr89d" alt="uniqlo">
+                </a>
+            </div>
+            <div class="cat">
+                <a href="https://www.jdsports.co.th/">
+                    <img src="https://www.jdsports.co.th/cdn/shop/collections/only_jd_2.jpg?crop=center&height=500&v=1795575741" alt="jdsport">
+                </a>
+            </div>
+        </div>
+        <hr>
+            <footer class="footer">&copy; wil 2026</footer>
+    </body>
+</html>
