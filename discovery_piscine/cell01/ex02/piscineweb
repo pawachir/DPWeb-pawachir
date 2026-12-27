@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            piscine_web
+        </title>
+        <style>
+            h1 {text-align: center;}
+            
+            .gallery img {
+                width: 350px;
+                height: 350px;
+                object-fit: cover;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <h1>
+            Piscine Web
+        </h1>
+        <div class="gallery">
+            <img src="https://media.istockphoto.com/id/469524583/th/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2/%E0%B9%81%E0%B8%A1%E0%B8%A7.webp?s=2048x2048&w=is&k=20&c=FJKqOgIZfflc-l-I0oXk4NJVWUNxQU42JQtgSK3rIHQ=" alt="lolcat1">
+            <img src="https://media.istockphoto.com/id/532347698/th/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2/%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B9%81%E0%B8%A1%E0%B8%A7%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B9%81%E0%B8%97%E0%B9%87%E0%B8%81.webp?s=2048x2048&w=is&k=20&c=GMnkOlqFrPz6GIyZdRjjYFzg34E_NDWcXVbhj_7MU-I=" alt="lolcat2">
+        </div>
+    </body>
+</html>
